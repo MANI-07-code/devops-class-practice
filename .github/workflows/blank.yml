@@ -5,4 +5,8 @@ jobs:
       runs-on: ubuntu-latest
       steps:
         - name : hello step
-          run: echo "welcome to github action"
+          run:  |
+               echo "github action using pipe"
+               echo "welcome to github action 1"
+               echo "welcome to github action 2"
+               
